@@ -1,5 +1,5 @@
 // Classes & Objects - Question 3: MainApp Class
-// Author: S08-8511-2024
+// Author: S08-8511-2024.
 // Date: Nov 24, 2025
 
 import java.util.Scanner;
